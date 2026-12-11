@@ -1,0 +1,5 @@
+
+===== SMART EVENT ENTRY AND CROWD MANAGEMENT =====
+1. Run the main flow (reserve -> entry -> exit -> report)
+0. Exit
+Choose: Goodbye.

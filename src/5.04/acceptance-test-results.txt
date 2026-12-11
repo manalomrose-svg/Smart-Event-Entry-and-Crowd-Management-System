@@ -1,0 +1,32 @@
+PASS: Customer overrides participant type
+PASS: Staff overrides participant type
+PASS: Guest overrides participant type
+PASS: PriorityGuest overrides participant type
+PASS: PriorityGuest overrides queue priority
+PASS: Polymorphic description works for Customer
+PASS: Polymorphic description works for Staff
+PASS: Polymorphic description works for Guest
+PASS: Polymorphic description works for Priority guest
+PASS: Expected-population capacity policy
+PASS: Venue-cap capacity policy
+PASS: Capacity variants have distinct names
+PASS: FIFO serves first queued guest first
+PASS: Priority policy serves priority guest first
+PASS: Guest enters while capacity is available
+PASS: Guest is queued when capacity is full
+PASS: Queue stores waiting guest
+PASS: Next queued guest is admitted after exit
+PASS: Crowd count remains accurate after queue admission
+PASS: Staff dashboard shows current capacity usage
+PASS: Staff dashboard reads live guest status
+PASS: App facade compiles the event report
+PASS: Duplicate guest produces a meaningful domain exception
+PASS: New capacity rule plugs in without changing existing policy classes
+PASS: Full workflow confirms a valid reservation
+PASS: Staff verifies the reservation number
+PASS: Full workflow registers a listed guest
+PASS: Full workflow records guest exit time
+PASS: Full workflow records a denied entry
+PASS: Full workflow calculates no-shows in event report
+
+RESULT: 30 checks passed.
